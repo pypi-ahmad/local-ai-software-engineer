@@ -1,0 +1,44 @@
+fallback_base_urls:
+  - "http://host.docker.internal:11435"
+  - "http://172.17.0.1:11435"
+
+profiles:
+  chat:
+    preferred_caps: ["general"]
+    max_size_gb: 6.5
+  code:
+    preferred_caps: ["code", "reasoning"]
+    max_size_gb: 6.0
+  review:
+    preferred_caps: ["code", "reasoning"]
+    max_size_gb: 6.0
+  embedding:
+    preferred_caps: ["embedding"]
+    max_size_gb: 5.0
+  ocr:
+    preferred_caps: ["ocr"]
+    max_size_gb: 7.0
+  translation:
+    preferred_caps: ["translation"]
+    max_size_gb: 6.0
+
+capability_hints:
+  embedding:
+    - "embed"
+  ocr:
+    - "ocr"
+  translation:
+    - "translate"
+  code:
+    - "code"
+    - "phi"
+    - "qwen"
+    - "granite"
+  reasoning:
+    - "qwen"
+    - "granite"
+    - "nemotron"
+  general:
+    - "qwen"
+    - "granite"
+    - "ministral"

@@ -1,0 +1,7 @@
+erDiagram
+  users ||--o{ repositories : owns
+  repositories ||--o{ repo_files : contains
+  repo_files ||--o{ symbols : defines
+  chat_sessions ||--o{ chat_messages : has
+  agent_runs ||--o{ agent_steps : has
+  terminal_sessions ||--o{ terminal_commands : has
