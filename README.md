@@ -268,3 +268,5 @@ docker compose -p lseprod -f infra/docker-compose.yml down
 ## 9) License
 
 MIT
+
+<p align="center">Made with ❤️ by Ahmad Mujtaba</p>
